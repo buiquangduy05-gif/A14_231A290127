@@ -1,0 +1,7 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.A14_231A290127" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#0F2A3F</item>
+    </style>
+
+    <style name="Theme.A14_231A290127" parent="Base.Theme.A14_231A290127" />
+</resources>

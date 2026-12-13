@@ -1,0 +1,26 @@
+# Bảo mật kho khóa ký ứng dụng (TUYỆT ĐỐI KHÔNG đưa lên GitHub)
+keystore.properties
+*.jks
+*.keystore
+
+# Tệp cấu hình cục bộ và thư mục sinh tự động của Gradle / Android Studio
+local.properties
+.gradle/
+/build/
+app/build/
+/*/build/
+.idea/
+*.iml
+*.apk
+*.aab
+*.ap_
+*.dex
+mapping.txt
+app/mapping.txt
+captures/
+.navigation/
+.externalNativeBuild/
+.cxx/
+*.log
+.DS_Store
+Thumbs.db
