@@ -12,6 +12,10 @@ if (khoaFile.exists()) {
     FileInputStream(khoaFile).use { khoaProps.load(it) }
 }
 
+// Hỗ trợ đo kích thước APK trước/sau R8 (Bài nâng cao 2):
+// Mặc định bật R8 (true). Truyền -PtatR8=true khi cần build bản đối chứng chưa rút gọn.
+val batR8 = !project.hasProperty("tatR8")
+
 android {
     namespace = "vn.edu.vhu.ltdd.a14_231a290127"
     compileSdk = 37
@@ -48,8 +52,8 @@ android {
             isMinifyEnabled = false
         }
         release {
-            isMinifyEnabled = true
-            isShrinkResources = true
+            isMinifyEnabled = batR8
+            isShrinkResources = batR8
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
